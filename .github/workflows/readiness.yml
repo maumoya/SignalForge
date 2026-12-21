@@ -14,7 +14,7 @@ jobs:
           fetch-depth: 0
       - name: Measure Skill Forger E2E readiness
         id: forge
-        uses: maumoya/skill-forger-e2e@84911a7d2d60aca8b6db8a837d275155d1811207
+        uses: maumoya/skill-forger-e2e@2a370f4e49cbaffe8648e804075d31ae83dfcd14
         with:
           path: .
           repo: maumoya/SignalForge
